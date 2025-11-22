@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Veniceeeeeeeee</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #fce4ec;
+            font-family: "Poppins", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        #heart-btn {
+            font-size: 60px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            animation: heartbeat 1.2s infinite;
+            user-select: none;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            30% { transform: scale(1.2); }
+            60% { transform: scale(1); }
+        }
+
+        #letter-container {
+            position: absolute;
+            top: -120%;
+            width: 90%;
+            max-width: 450px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            transition: top 2.5s ease-in-out; 
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        #letter-container.show {
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #d81b60;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEART BUTTON -->
+    <button id="heart-btn">❤️</button>
+
+    <!-- HIDDEN LETTER -->
+    <div id="letter-container">
+        <h2>Hi, Venice kooooo</h2>
+        <p>
+            First of all, I know u love hand written letters but I want to write a letter for u in my own special way hehe. 
+            I know this is a tough week or month for us right now but I just want you to know na I'm super grateful that even we both face challenges, we still choose to stay and fight for us.
+            Babyyy I promise to always be here for you, to support you, and to love you unconditionally. You are my everything and I can't wait to see what the future holds for us. 
+            Thank you for being my rock and my safe haven. I love you more than words can express.
+            Baby takbo ka lang saakin and mag rest if u ever feel that the world is too much for you. I'll always be here to catch you. 
+            Thank you for accepting me for who I am and for loving me despite my flaws. You make me a better person every day and I am so lucky to have you in my life.
+            I'm so lucky to have u as my babyyy, my bestfriend, my kaaway hehehehee jkkk. You make my life so much brighter and happier. 
+            I promise to always cherish and love. I will never ever waste the chance that you gave me to be with you. Ingat ka always, take careee. Wag kakalimutan magdala ng payong hehehe u know rainy season nanaman.
+            Miss na miss na miss na kitaaaaa, after all of this busy week, bawi us sa isa't isaaaa. I miss our roblox dates, our dimsum dates, and most especially our cuddles and kisses hehehehe.
+            Stay safe always my babyyyy. 
+            <br><br>
+            I love you. ❤️
+        </p>
+    </div>
+
+    <script>
+        const heart = document.getElementById("heart-btn");
+        const letter = document.getElementById("letter-container");
+
+        heart.addEventListener("click", () => {
+            heart.style.display = "none";
+            letter.classList.add("show");
+        });
+    </script>
+
+</body>
+</html>
